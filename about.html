@@ -1,0 +1,1161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="./output/style.css" />
+    <link rel="icon" type="image/ico" href="./Assets/favicon.ico" />
+  </head>
+  <body class="overflow-x-hidden">
+    <!-- Navbar section -->
+    <header>
+      <div class="abt-con">
+        <nav class="flex items-center justify-between absolute w-full z-10 p-0">
+          <div class="nav-logo ml-10">
+            <a href="./index.html">
+              <img
+                class="w-full h-full object-cover cursor-pointer"
+                src="./Assets/Group208.png"
+                alt=""
+              />
+            </a>
+          </div>
+          <div
+            class="navbar-collapsed hidden 2xl:flex items-center justify-between grow py-4 font-inter text-[#1B3858] text-[24px] bg-white/60 backdrop-blur-md rounded-bl-[80px] ml-30"
+          >
+            <ul class="flex items-center">
+              <li class="first:ml-20 nav-items mr-7">
+                <a
+                  class="nav-links hover:text-[#ff5b5b] font-inter"
+                  href="./index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-items mr-7">
+                <a
+                  class="nav-links hover:text-[#ff5b5b] font-inter"
+                  href="about.html"
+                  >About</a
+                >
+              </li>
+              <li class="nav-items mr-7">
+                <a
+                  class="nav-links hover:text-[#ff5b5b] font-inter"
+                  href="./services.html"
+                  >Service</a
+                >
+              </li>
+              <li class="nav-items mr-7">
+                <a
+                  class="nav-links hover:text-[#ff5b5b] font-inter"
+                  href="./contact.html"
+                  >Contacts</a
+                >
+              </li>
+              <li class="nav-items mr-7">
+                <a
+                  class="nav-links hover:text-[#ff5b5b] font-inter"
+                  href="./doctors.html"
+                  >Doctors</a
+                >
+              </li>
+            </ul>
+            <div class="nav-icon flex items-center">
+              <div class="cart-icon">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M22.4 22.4C23.1426 22.4 23.8548 22.695 24.3799 23.2201C24.905 23.7452 25.2 24.4574 25.2 25.2C25.2 25.9426 24.905 26.6548 24.3799 27.1799C23.8548 27.705 23.1426 28 22.4 28C21.6574 28 20.9452 27.705 20.4201 27.1799C19.895 26.6548 19.6 25.9426 19.6 25.2C19.6 23.646 20.846 22.4 22.4 22.4ZM0 0H4.578L5.894 2.8H26.6C26.9713 2.8 27.3274 2.9475 27.59 3.21005C27.8525 3.4726 28 3.8287 28 4.2C28 4.438 27.93 4.676 27.832 4.9L22.82 13.958C22.344 14.812 21.42 15.4 20.37 15.4H9.94L8.68 17.682L8.638 17.85C8.638 17.9428 8.67487 18.0318 8.74051 18.0975C8.80615 18.1631 8.89517 18.2 8.988 18.2H25.2V21H8.4C7.65739 21 6.9452 20.705 6.4201 20.1799C5.895 19.6548 5.6 18.9426 5.6 18.2C5.6 17.71 5.726 17.248 5.936 16.856L7.84 13.426L2.8 2.8H0V0ZM8.4 22.4C9.14261 22.4 9.8548 22.695 10.3799 23.2201C10.905 23.7452 11.2 24.4574 11.2 25.2C11.2 25.9426 10.905 26.6548 10.3799 27.1799C9.8548 27.705 9.14261 28 8.4 28C7.65739 28 6.9452 27.705 6.4201 27.1799C5.895 26.6548 5.6 25.9426 5.6 25.2C5.6 23.646 6.846 22.4 8.4 22.4ZM21 12.6L24.892 5.6H7.196L10.5 12.6H21Z"
+                    fill="#1B3858"
+                  />
+                </svg>
+              </div>
+              <div class="search-icon ml-10.5">
+                <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M10.3556 20.7112C7.46136 20.7112 5.01212 19.7086 3.00791 17.7033C1.0037 15.6981 0.00106296 13.2488 8.42948e-07 10.3556C-0.00106127 7.46242 1.00157 5.01318 3.00791 3.00791C5.01424 1.00264 7.46348 0 10.3556 0C13.2478 0 15.6975 1.00264 17.7049 3.00791C19.7123 5.01318 20.7144 7.46242 20.7112 10.3556C20.7112 11.5239 20.5254 12.6259 20.1536 13.6615C19.7819 14.697 19.2774 15.6131 18.6401 16.4097L27.5619 25.3314C27.854 25.6235 28 25.9953 28 26.4467C28 26.8981 27.854 27.2698 27.5619 27.5619C27.2698 27.854 26.8981 28 26.4467 28C25.9953 28 25.6235 27.854 25.3314 27.5619L16.4097 18.6401C15.6131 19.2774 14.697 19.7819 13.6615 20.1536C12.6259 20.5254 11.5239 20.7112 10.3556 20.7112ZM10.3556 17.5249C12.3471 17.5249 14.0401 16.8281 15.4347 15.4347C16.8292 14.0412 17.526 12.3481 17.5249 10.3556C17.5238 8.36309 16.8271 6.67061 15.4347 5.27818C14.0422 3.88575 12.3492 3.18847 10.3556 3.18634C8.36203 3.18422 6.66955 3.8815 5.27818 5.27818C3.88681 6.67486 3.18953 8.36734 3.18634 10.3556C3.18316 12.3439 3.88044 14.0369 5.27818 15.4347C6.67592 16.8324 8.3684 17.5291 10.3556 17.5249Z"
+                    fill="#1B3858"
+                  />
+                </svg>
+              </div>
+              <div class="signIn mr-10.5 ml-10.5 hover:text-[#ff5b5b]">
+                Sign In
+              </div>
+              <div
+                class="signUp mr-15 font-inter hover:text-[#ff5b5b] py-3 px-5 rounded-full text-white bg-[#1B3858] hover:bg-[#000326] cursor-pointer"
+              >
+                Sign Up
+              </div>
+            </div>
+          </div>
+          <button class="flex 2xl:hidden mr-15 flex-col gap-1">
+            <span class="w-9 h-0.5 bg-yellow-300 z-20"></span>
+            <span class="w-9 h-0.5 bg-yellow-300 z-20"></span>
+            <span class="w-9 h-0.5 bg-yellow-300 z-20"></span>
+          </button>
+        </nav>
+        <div class="banner-sec relative">
+          <div class="abt-con">
+            <div class="banner-img relative">
+              <img
+                class="cursor-pointer"
+                class="w-full h-full object-cover"
+                src="./Assets/Rectangle35.png"
+                alt=""
+              />
+              <div class="absolute bottom-[30%] left-[40%] mx-auto">
+                <p
+                  class="text-center font-inter text-white mb-12 mx-auto sm:text-[40px] md:text-[50px] lg:text-[60px] xl-text-[80px] text-[40px]"
+                >
+                  About Us
+                </p>
+                <p
+                  class="font-inter text-center text-white mx-auto text-[20px]"
+                >
+                  Home / About us
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Smile section -->
+
+    <section class="pt-20 pb-50">
+      <div class="container">
+        <div
+          class="smile-sec flex justify-start items-center -mx-3.75 sm:flex-wrap flex-wrap 2xl:flex-nowrap"
+        >
+          <div class="smile-lft sm:w-full lg:w-full w-[50%] relative px-3.75">
+            <div class="abt-divider mt-30">
+              <h3 class="text-[60px] text-[#1B3858] font-inter">568K</h3>
+              <p class="text-[16px] mb-13">Successful Cases</p>
+              <h3 class="text-[60px] text-[#1B3858] font-inter">90+</h3>
+              <p class="text-[16px] mb-13">Worldwide Clinic</p>
+              <h3 class="text-[60px] text-[#1B3858] font-inter">5M</h3>
+              <p class="text-[16px] mb-13 font-inter">Cosmetic Surgeries</p>
+              <h3 class="text-[60px] text-[#1B3858] font-inter">9/10</h3>
+              <p class="text-[16px] mb-13">Client Ratings</p>
+            </div>
+            <div class="absolute bottom-0 left-[22%]">
+              <img
+                class="cursor-pointer"
+                src="./Assets/Rectangle37.png"
+                alt=""
+              />
+            </div>
+          </div>
+          <div class="smile-rht sm:w-full lg:w-full w-[50%] ml-5 px-3.75">
+            <p class="text-[16px] text-[#1B3858] font-inter">Our Story</p>
+            <p class="text-[48px] text-[#1B3858] max-w-161.25 mb-7 font-inter">
+              Smiles More Radiant And Healthy Is Our Passion
+            </p>
+            <p class="max-w-161.75 text-[16px] text-[#000326] font-inter">
+              Arcu dui vivamus arcu felis bibendum ut tristique et
+              egestas.imperdiet proin fermentum leo. Tempor nec feugiat nisl
+              pretium fusce id velit ut.
+            </p>
+            <p
+              class="max-w-207.25 text-[20px] text-[#1B3858] mt-7 mb-6 font-inter"
+            >
+              “Ultrices sagittis orci a scelerisque. Suspendisse ultrices
+              gravida dictum fusce. At Leo Ac Velit Dapibus Convallis Id Sed
+              Felis. Nunc Consectetur Nulla Pharetra Libero Placerat”
+            </p>
+            <div class="smile-abt-img">
+              <img
+                class="cursor-pointer"
+                src="./Assets/pngwing.com21.png"
+                alt=""
+              />
+            </div>
+            <p class="text-[24px] text-[#1B3858] mt-6 mb-11">
+              DR Shilani Piyasena , Chief Dentist
+            </p>
+            <div class="smile-btn flex flex-wrap justify-start items-center">
+              <div class="primary-btn">
+                <a
+                  class="text-white hover:text-[#000000] hover:bg-[#A8DF8E] bg-[#000326] py-3 px-7 rounded-full mr-9.5 transition-transform duration-500 hover:scale-110"
+                  href=""
+                  >READ MORE</a
+                >
+              </div>
+              <div class="primary-btn">
+                <a
+                  class="text-[#000000] hover:text-white hover:bg-[#A8DF8E] hover:border-white bg-white border border-[#000000] py-3 px-7 rounded-full mr-9.5 transition-transform duration-500 hover:scale-110"
+                  href=""
+                  >APPOINTED</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expert section -->
+    <section class="expert-sec">
+      <div class="container">
+        <div class="Expert-img bg-[#000326] min-h-144.75">
+          <div
+            class="expert-divider flex justify-start items-center sm:flex-wrap flex-wrap 2xl:flex-nowrap"
+          >
+            <div class="expert-lft smw-full lg:w-full w-[50%] px-3.75">
+              <p class="text-white text-[16px] pt-18 font-inter">
+                EXPERTISE SERVICE
+              </p>
+              <p class="text-white mt-6 mb-10 max-w-170 text-[48px] font-inter">
+                Globally Leading Advanced Multispecialty Dental Hospital
+              </p>
+              <p class="text-white text-[20px] max-w-174.25 mb-10 font-inter">
+                Dignissim cras tincidunt lobortis feugiat vivamus .ut leo vitae
+                purus condimentum dignissim. Duis ultricies libero sit amet
+                aliquam fermentum. Fusce faucibus
+              </p>
+              <ul class="list-disc pl-5">
+                <li class="text-white text-[20px] font-inter">
+                  Vel facilisis volutpat est velit egestas.
+                </li>
+                <li class="text-white text-[20px] font-inter">
+                  Ornare suspendisse sed nisi lacus.
+                </li>
+                <li class="text-white text-[20px] font-inter">
+                  Facilisis mauris sit amet massa vitae.
+                </li>
+                <li class="text-white text-[20px] font-inter">
+                  Libero id faucibus Morbi euismod.
+                </li>
+              </ul>
+            </div>
+
+            <div class="expert-rht smw-full lg:w-full w-[50%]">
+              <div class="rht-img relative h-200">
+                <img
+                  class="mr-1 bottom-[10%] left-[4%] absolute md:top-[10%] left-[5%] xl:absolute object-contain cursor-pointer"
+                  src="./Assets/Rectangle39.png"
+                  alt=""
+                />
+
+                <img
+                  class="top-[30%] left-[36%] absolute md:bottom-[5%] left-[5%] md:absolute cursor-pointer"
+                  src="./Assets/Rectangle52.png"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service section -->
+
+    <section class="pt-26 pb-25 bg-[#F5F5F5]">
+      <div class="container">
+        <h6 class="max-w-200.75 text-[#1B3858] mb-6 font-inter">
+          UNIQUE SERVICES
+        </h6>
+        <h1
+          class="max-w-200.75 text-[#1B3858] font-inter text-[48px] leading-14.5 mb-20"
+        >
+          We Are Top Providers Of Dentistry & Oral Health Services
+        </h1>
+        <div
+          class="service-sec flex justify-center items-center sm:flex-wrap flex-wrap 2xl:flex-nowrap"
+        >
+          <div
+            class="serv-divider w-full sm:w-[66.66%] lg:w-[33.33%] 2xl:mb-0 mb-8"
+          >
+            <div
+              class="implant bg-[#F0FFDF] pt-6 pb-9 px-12 shadow-2xl rounded-[20px]"
+            >
+              <div class="tooth-sec flex justify-between items-end">
+                <img
+                  class="cursor-pointer"
+                  src="./Assets/implant1.png"
+                  alt=""
+                />
+                <img class="cursor-pointer" src="./Assets/01.png" alt="" />
+              </div>
+              <h5 class="text-[28px] mt-5 mb-1">Implant Dentistry</h5>
+              <p class="text-[16px] max-w-101.25">
+                Ullamcorper morbi tincidunt ornare massa eget. In aliquam sem
+                fringilla ut morbi tincidunt augue vulputate.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serv-divider w-full sm:w-[66.66%] lg:w-[33.33%] 2xl:mb-0 mb-8"
+          >
+            <div
+              class="implant bg-[#F0FFDF] pt-6 pb-9 px-12 shadow-2xl rounded-[20px] mx-5"
+            >
+              <div class="tooth-sec flex justify-between items-end">
+                <img src="./Assets/implant2.png" alt="" />
+                <img src="./Assets/02.png" alt="" />
+              </div>
+              <h5 class="text-[28px] mt-5 mb-1">Laser Dentistry</h5>
+              <p class="text-[16px] max-w-101.25">
+                Ullamcorper morbi tincidunt ornare massa eget. In aliquam sem
+                fringilla ut morbi tincidunt augue vulputate.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serv-divider w-full sm:w-[66.66%] lg:w-[33.33%] 2xl:mb-0 mb-8"
+          >
+            <div
+              class="implant bg-[#F0FFDF] pt-6 pb-9 px-12 shadow-2xl rounded-[20px]"
+            >
+              <div class="tooth-sec flex justify-between items-end">
+                <img src="./Assets/implant3.png" alt="" />
+                <img src="./Assets/03.png" alt="" />
+              </div>
+              sm: lg:
+              <h5 class="text-[28px] mt-5 mb-1">Laser Dentistry</h5>
+              <p class="text-[16px] max-w-101.25">
+                Ullamcorper morbi tincidunt ornare massa eget. In aliquam sem
+                fringilla ut morbi tincidunt augue vulputate.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="service-sec flex justify-center items-center mt-15 sm:flex-wrap flex-wrap 2xl:flex-nowrap"
+        >
+          <div
+            class="serv-divider w-full sm:w-[66.66%] lg:w-[33.33%] 2xl:mb-0 mb-8"
+          >
+            <div
+              class="implant bg-[#F0FFDF] pt-6 pb-9 px-12 shadow-2xl rounded-[20px]"
+            >
+              <div class="tooth-sec flex justify-between items-end">
+                <img src="./Assets/implant4.png" alt="" />
+                <img src="./Assets/04.png" alt="" />
+              </div>
+              <h5 class="text-[28px] mt-5 mb-1">Implant Dentistry</h5>
+              <p class="text-[16px] max-w-101.25">
+                Ullamcorper morbi tincidunt ornare massa eget. In aliquam sem
+                fringilla ut morbi tincidunt augue vulputate.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serv-divider w-full sm:w-[66.66%] lg:w-[33.33%] 2xl:mb-0 mb-8"
+          >
+            <div
+              class="implant bg-[#F0FFDF] pt-6 pb-9 px-12 shadow-2xl rounded-[20px] mx-5"
+            >
+              <div class="tooth-sec flex justify-between items-end">
+                <img src="./Assets/implant5.png" alt="" />
+                <img src="./Assets/05.png" alt="" />
+              </div>
+              <h5 class="text-[28px] mt-5 mb-1">Laser Dentistry</h5>
+              <p class="text-[16px] max-w-101.25">
+                Ullamcorper morbi tincidunt ornare massa eget. In aliquam sem
+                fringilla ut morbi tincidunt augue vulputate.
+              </p>
+            </div>
+          </div>
+          <div
+            class="serv-divider w-full sm:w-[66.66%] lg:w-[33.33%] 2xl:mb-0 mb-8"
+          >
+            <div
+              class="implant bg-[#F0FFDF] pt-6 pb-9 px-12 shadow-2xl rounded-[20px]"
+            >
+              <div class="tooth-sec flex justify-between items-end">
+                <img src="./Assets/implant6.png" alt="" />
+                <img src="./Assets/06.png" alt="" />
+              </div>
+              <h5 class="text-[28px] mt-5 mb-1">Laser Dentistry</h5>
+              <p class="text-[16px] max-w-101.25">
+                Ullamcorper morbi tincidunt ornare massa eget. In aliquam sem
+                fringilla ut morbi tincidunt augue vulputate.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- testimonial section -->
+
+    <section class="pt-20 pb-20">
+      <div class="container">
+        <h6 class="text-[31B3858] text-[16px] text-center font-inter">
+          TOP RATED REVIEWS
+        </h6>
+        <h1
+          class="text-[31B3858] text-[48px] text-center mb-21 mt-6 font-inter"
+        >
+          Our Client Testimonials
+        </h1>
+        <div class="star-sec justify-center mx-auto items-center flex">
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 30 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+              fill="#FEE271"
+            />
+          </svg>
+
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 30 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+              fill="#FEE271"
+            />
+          </svg>
+
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 30 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+              fill="#FEE271"
+            />
+          </svg>
+
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 30 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+              fill="#FEE271"
+            />
+          </svg>
+
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 30 30"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+              fill="#FEE271"
+            />
+          </svg>
+        </div>
+        <p class="max-w-235.25 text-[#1B3858] text-center mx-auto font-inter">
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry. Lorem Ipsum has been the industry's standard dummy text ever
+          since the 1500s, when an unknown printer took a galley of type and
+          scrambled it to make a type specimen book. It has survived not only
+          five centuries, but also the leap into
+        </p>
+        <img
+          class="mx-auto cursor-pointer py-5"
+          src="./Assets/Ellipse17.png"
+          alt=""
+        />
+        <p class="text-[20px] text-center text-[#1B3858] font-inter">
+          Aditi Mahajan
+        </p>
+        <p class="text-[16px] text-center text-[#1B3858] mt-1">
+          Pune, Maharastra
+        </p>
+      </div>
+    </section>
+    <!-- Dedicate section -->
+    <section class="pt-22 pb-37.5 bg-[#F0FFDF]">
+      <div class="container">
+        <div
+          class="dedicate-sec flex justify-center items-center sm:flex-wrap flex-wrap 2xl:flex-nowrap"
+        >
+          <div class="dedi-one w-full sm:w-[50%] lg:w-[25%] mr-5">
+            <p class="text-[16px] text-[#1B3858] font-inter">
+              EXPERT & PROFESSIONAL
+            </p>
+            <p class="text-[48px] py-6 max-w-97.75 text-[#1B3858]">
+              Our Dedicated Dental Team
+            </p>
+            <p class="max-w-90.75 mb-31 text-[#1B3858] font-inter">
+              Curabitur vitae nunc sed velit dignissim sodales ut eu sem. Amet
+              luctus venenatis lectus magna.
+            </p>
+            <div
+              class="primary-btn px-11 py-7 bg-[#448AFF] rounded-[10px] mb-5"
+            >
+              <div class="emerg-btn flex justify-center items-center">
+                <svg
+                  width="50"
+                  height="50"
+                  viewBox="0 0 50 50"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect
+                    x="0.5"
+                    y="0.5"
+                    width="49"
+                    height="49"
+                    rx="24.5"
+                    stroke="white"
+                  />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.75 10.4167C18.75 9.3116 19.189 8.25179 19.9704 7.47039C20.7518 6.68899 21.8116 6.25 22.9167 6.25H27.0833C28.1884 6.25 29.2482 6.68899 30.0296 7.47039C30.811 8.25179 31.25 9.3116 31.25 10.4167V18.75H39.5833C40.6884 18.75 41.7482 19.189 42.5296 19.9704C43.311 20.7518 43.75 21.8116 43.75 22.9167V27.0833C43.75 28.1884 43.311 29.2482 42.5296 30.0296C41.7482 30.811 40.6884 31.25 39.5833 31.25H31.25V39.5833C31.25 40.6884 30.811 41.7482 30.0296 42.5296C29.2482 43.311 28.1884 43.75 27.0833 43.75H22.9167C21.8116 43.75 20.7518 43.311 19.9704 42.5296C19.189 41.7482 18.75 40.6884 18.75 39.5833V31.25H10.4167C9.3116 31.25 8.25179 30.811 7.47039 30.0296C6.68899 29.2482 6.25 28.1884 6.25 27.0833V22.9167C6.25 21.8116 6.68899 20.7518 7.47039 19.9704C8.25179 19.189 9.3116 18.75 10.4167 18.75H18.75V10.4167Z"
+                    fill="white"
+                  />
+                </svg>
+                <div class="ml-6">
+                  <p class="text-white mb-3.5 text-[16px]">
+                    call +007874563756
+                  </p>
+                  <p class="text-white text-[20px]">FOR EMERGENCY</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="deditwo w-full sm:w-[50%] lg:w-[25%] shadow-2xl">
+            <div class="dimg1 px-2 py-5">
+              <img
+                class="cursor-pointer mx-auto"
+                src="./Assets/Ellipse18.png"
+                alt=""
+              />
+              <p class="text-center mt-6 mb-2 text-[#1B3858] text-[16px]">
+                Oral Pathologist
+              </p>
+              <p class="text-center mb-5.5 text-[#1B3858] text-[28px]">
+                Pietrina Isidora
+              </p>
+              <ul class="flex justify-center items-center">
+                <li class="">
+                  <a href="">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20 3.75C23.45 3.75 26.25 6.55 26.25 10V20C26.25 23.45 23.45 26.25 20 26.25H10C6.55 26.25 3.75 23.45 3.75 20V10C3.75 6.55 6.55 3.75 10 3.75H15H20Z"
+                        stroke="#1B3858"
+                        stroke-opacity="0.6"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 10C17.7625 10 20 12.2375 20 15C20 17.7625 17.7625 20 15 20C12.2375 20 10 17.7625 10 15C10 12.2375 12.2375 10 15 10Z"
+                        stroke="#1B3858"
+                        stroke-opacity="0.6"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M21.25 10.625C22.2855 10.625 23.125 9.78553 23.125 8.75C23.125 7.71447 22.2855 6.875 21.25 6.875C20.2145 6.875 19.375 7.71447 19.375 8.75C19.375 9.78553 20.2145 10.625 21.25 10.625Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <svg
+                      class="mx-3"
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.5 16.875H20.625L21.875 11.875H17.5V9.375C17.5 8.0875 17.5 6.875 20 6.875H21.875V2.675C21.4675 2.62125 19.9287 2.5 18.3037 2.5C14.91 2.5 12.5 4.57125 12.5 8.375V11.875H8.75V16.875H12.5V27.5H17.5V16.875Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.5 18.75L18.9875 15L12.5 11.25V18.75ZM26.95 8.9625C27.1125 9.55 27.225 10.3375 27.3 11.3375C27.3875 12.3375 27.425 13.2 27.425 13.95L27.5 15C27.5 17.7375 27.3 19.75 26.95 21.0375C26.6375 22.1625 25.9125 22.8875 24.7875 23.2C24.2 23.3625 23.125 23.475 21.475 23.55C19.85 23.6375 18.3625 23.675 16.9875 23.675L15 23.75C9.7625 23.75 6.5 23.55 5.2125 23.2C4.0875 22.8875 3.3625 22.1625 3.05 21.0375C2.8875 20.45 2.775 19.6625 2.7 18.6625C2.6125 17.6625 2.575 16.8 2.575 16.05L2.5 15C2.5 12.2625 2.7 10.25 3.05 8.9625C3.3625 7.8375 4.0875 7.1125 5.2125 6.8C5.8 6.6375 6.875 6.525 8.525 6.45C10.15 6.3625 11.6375 6.325 13.0125 6.325L15 6.25C20.2375 6.25 23.5 6.45 24.7875 6.8C25.9125 7.1125 26.6375 7.8375 26.95 8.9625Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="deditwo w-full sm:w-[50%] lg:w-[25%] shadow-2xl">
+            <div class="dimg1 px-8 py-5">
+              <img
+                class="cursor-pointer mx-auto"
+                src="./Assets/Ellipse19.png"
+                alt=""
+              />
+              <p class="text-center mt-6 mb-2 text-[#1B3858] text-[16px]">
+                Prosthodontist
+              </p>
+              <p class="text-center mb-5.5 text-[#1B3858] text-[28px]">
+                Lucio Joele
+              </p>
+              <ul class="flex justify-center items-center">
+                <li class="">
+                  <a href="">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20 3.75C23.45 3.75 26.25 6.55 26.25 10V20C26.25 23.45 23.45 26.25 20 26.25H10C6.55 26.25 3.75 23.45 3.75 20V10C3.75 6.55 6.55 3.75 10 3.75H15H20Z"
+                        stroke="#1B3858"
+                        stroke-opacity="0.6"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 10C17.7625 10 20 12.2375 20 15C20 17.7625 17.7625 20 15 20C12.2375 20 10 17.7625 10 15C10 12.2375 12.2375 10 15 10Z"
+                        stroke="#1B3858"
+                        stroke-opacity="0.6"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M21.25 10.625C22.2855 10.625 23.125 9.78553 23.125 8.75C23.125 7.71447 22.2855 6.875 21.25 6.875C20.2145 6.875 19.375 7.71447 19.375 8.75C19.375 9.78553 20.2145 10.625 21.25 10.625Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <svg
+                      class="mx-3"
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.5 16.875H20.625L21.875 11.875H17.5V9.375C17.5 8.0875 17.5 6.875 20 6.875H21.875V2.675C21.4675 2.62125 19.9287 2.5 18.3037 2.5C14.91 2.5 12.5 4.57125 12.5 8.375V11.875H8.75V16.875H12.5V27.5H17.5V16.875Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <svg
+                      class=""
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.5 18.75L18.9875 15L12.5 11.25V18.75ZM26.95 8.9625C27.1125 9.55 27.225 10.3375 27.3 11.3375C27.3875 12.3375 27.425 13.2 27.425 13.95L27.5 15C27.5 17.7375 27.3 19.75 26.95 21.0375C26.6375 22.1625 25.9125 22.8875 24.7875 23.2C24.2 23.3625 23.125 23.475 21.475 23.55C19.85 23.6375 18.3625 23.675 16.9875 23.675L15 23.75C9.7625 23.75 6.5 23.55 5.2125 23.2C4.0875 22.8875 3.3625 22.1625 3.05 21.0375C2.8875 20.45 2.775 19.6625 2.7 18.6625C2.6125 17.6625 2.575 16.8 2.575 16.05L2.5 15C2.5 12.2625 2.7 10.25 3.05 8.9625C3.3625 7.8375 4.0875 7.1125 5.2125 6.8C5.8 6.6375 6.875 6.525 8.525 6.45C10.15 6.3625 11.6375 6.325 13.0125 6.325L15 6.25C20.2375 6.25 23.5 6.45 24.7875 6.8C25.9125 7.1125 26.6375 7.8375 26.95 8.9625Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="deditwo w-full sm:w-[50%] lg:w-[25%] shadow-2xl">
+            <div class="dimg1 px-8 py-5">
+              <img
+                class="cursor-pointer mx-auto"
+                src="./Assets/Ellipse20.png "
+                alt=""
+              />
+              <p
+                class="text-center mt-6 mb-2 text-[#1B3858] text-[16px] font-inter"
+              >
+                Minimal Intervention Dentistry
+              </p>
+              <p
+                class="text-center mb-5.5 text-[#1B3858] text-[28px] font-inter"
+              >
+                Basilio Ettore
+              </p>
+              <ul class="flex justify-center items-center">
+                <li class="">
+                  <a href="">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20 3.75C23.45 3.75 26.25 6.55 26.25 10V20C26.25 23.45 23.45 26.25 20 26.25H10C6.55 26.25 3.75 23.45 3.75 20V10C3.75 6.55 6.55 3.75 10 3.75H15H20Z"
+                        stroke="#1B3858"
+                        stroke-opacity="0.6"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 10C17.7625 10 20 12.2375 20 15C20 17.7625 17.7625 20 15 20C12.2375 20 10 17.7625 10 15C10 12.2375 12.2375 10 15 10Z"
+                        stroke="#1B3858"
+                        stroke-opacity="0.6"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M21.25 10.625C22.2855 10.625 23.125 9.78553 23.125 8.75C23.125 7.71447 22.2855 6.875 21.25 6.875C20.2145 6.875 19.375 7.71447 19.375 8.75C19.375 9.78553 20.2145 10.625 21.25 10.625Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <svg
+                      class="mx-3"
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.5 16.875H20.625L21.875 11.875H17.5V9.375C17.5 8.0875 17.5 6.875 20 6.875H21.875V2.675C21.4675 2.62125 19.9287 2.5 18.3037 2.5C14.91 2.5 12.5 4.57125 12.5 8.375V11.875H8.75V16.875H12.5V27.5H17.5V16.875Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.5 18.75L18.9875 15L12.5 11.25V18.75ZM26.95 8.9625C27.1125 9.55 27.225 10.3375 27.3 11.3375C27.3875 12.3375 27.425 13.2 27.425 13.95L27.5 15C27.5 17.7375 27.3 19.75 26.95 21.0375C26.6375 22.1625 25.9125 22.8875 24.7875 23.2C24.2 23.3625 23.125 23.475 21.475 23.55C19.85 23.6375 18.3625 23.675 16.9875 23.675L15 23.75C9.7625 23.75 6.5 23.55 5.2125 23.2C4.0875 22.8875 3.3625 22.1625 3.05 21.0375C2.8875 20.45 2.775 19.6625 2.7 18.6625C2.6125 17.6625 2.575 16.8 2.575 16.05L2.5 15C2.5 12.2625 2.7 10.25 3.05 8.9625C3.3625 7.8375 4.0875 7.1125 5.2125 6.8C5.8 6.6375 6.875 6.525 8.525 6.45C10.15 6.3625 11.6375 6.325 13.0125 6.325L15 6.25C20.2375 6.25 23.5 6.45 24.7875 6.8C25.9125 7.1125 26.6375 7.8375 26.95 8.9625Z"
+                        fill="#1B3858"
+                        fill-opacity="0.6"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="">
+      <div class="container">
+        <div class="footer-bg bg-[#000326] min-h-225.25">
+          <h6
+            class="font-inter text-white text-center pt-17 text-[40px] leading-7.5"
+          >
+            Join Our Newsletter
+          </h6>
+          <div
+            class="footer-hdr-2 flex flex-wrap justify-center items-center mx-auto mt-11"
+          >
+            <input
+              class="bg-white min-w-130 mr-8 min-h-18 rounded-[30px] py-4 pl-6 pr-64"
+              type="email"
+              name=""
+              id=""
+              placeholder="Email address"
+            />
+            <div class="primary-btn">
+              <a
+                class="text-white font-inter uppercase hover:text-[#000000] hover:bg-[#A8DF8E] bg-[#A9D6CB] py-2 px-8 rounded-[20px] mr-9.5 transition-transform duration-500 hover:scale-110"
+                href=""
+                >Subscribe</a
+              >
+            </div>
+          </div>
+          <div class="divide mt-23 px-15">
+            <div
+              class="footer-container sm:flex-wrap flex-wrap 2xl:flex-nowrap flex justify-center items-center"
+            >
+              <div class="thefine w-full sm:w-[50%] lg:w-[25%] mt-10">
+                <h3
+                  class="text-[24px] font-inter leaing-12.5 text-white font-bold"
+                >
+                  The Fine Tooth Company
+                </h3>
+                <p
+                  class="text-white max-w-82.5 mt-5 mb-9 text-[20px] font-normal font-inter"
+                >
+                  We specialise in personalised dental care tailored to meet the
+                  unique needs of each patient.
+                </p>
+                <div class="primary-btn mb-8">
+                  <a
+                    class="text-white font-inter uppercase hover:text-[#000000] hover:bg-[#A8DF8E] bg-[#A9D6CB] py-2 px-8 rounded-[20px] mr-9.5 transition-transform duration-500 hover:scale-110"
+                    href=""
+                    >Book Online</a
+                  >
+                </div>
+                <div
+                  class="review-sec bg-white py-4.5 px-6 rounded-[20px] flex justify-center items-center"
+                >
+                  <svg
+                    width="30"
+                    height="30"
+                    viewBox="0 0 30 30"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      opacity="0.987"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M13.5168 1.98891C14.8762 1.83703 15.6806 1.83703 17.1412 1.98891C19.7267 2.37158 22.1235 3.56669 23.985 5.40141C22.7271 6.59041 21.4857 7.79678 20.2612 9.02016C17.9162 7.03266 15.2987 6.57391 12.4087 7.64391C10.2887 8.61891 8.81247 10.1989 7.97997 12.3839C6.61954 11.3711 5.27684 10.3347 3.95247 9.27516C3.86043 9.22671 3.75531 9.20897 3.65247 9.22453C5.75622 5.16828 9.04372 2.75578 13.515 1.98703"
+                      fill="#F44336"
+                    />
+                    <path
+                      opacity="0.997"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M3.64873 9.22473C3.75498 9.20848 3.85561 9.22535 3.95061 9.27535C5.27498 10.3349 6.61769 11.3713 7.97811 12.3841C7.76403 13.2355 7.62908 14.1048 7.57498 14.981C7.62123 15.8285 7.75561 16.6604 7.97811 17.4766L3.74998 20.8422C1.90873 16.9947 1.87498 13.1222 3.64873 9.22473Z"
+                      fill="#FFC107"
+                    />
+                    <path
+                      opacity="0.999"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M23.7844 24.9186C22.4679 23.7576 21.0896 22.6685 19.6556 21.6561C21.0931 20.6411 21.9656 19.2486 22.2731 17.4786H15.2288V12.5868C19.2913 12.553 23.3519 12.5874 27.4106 12.6899C28.1806 16.8711 27.2913 20.6411 24.7425 23.9999C24.4394 24.3221 24.1184 24.6287 23.7844 24.9186Z"
+                      fill="#448AFF"
+                    />
+                    <path
+                      opacity="0.993"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.97813 17.4785C9.51562 21.2998 12.3344 23.0835 16.4344 22.8298C17.5853 22.6965 18.6888 22.2945 19.6556 21.656C21.0906 22.671 22.4669 23.7585 23.7844 24.9185C21.6968 26.7944 19.0352 27.9074 16.2338 28.076C15.5973 28.1269 14.9577 28.1269 14.3212 28.076C9.54875 27.5135 6.025 25.1023 3.75 20.8423L7.97813 17.4785Z"
+                      fill="#43A047"
+                    />
+                  </svg>
+                  <div class="star flex justify-center items-center ml-4 mr-2">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+                        fill="#FEE271"
+                      />
+                    </svg>
+
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+                        fill="#FEE271"
+                      />
+                    </svg>
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+                        fill="#FEE271"
+                      />
+                    </svg>
+
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+                        fill="#FEE271"
+                      />
+                    </svg>
+
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M15 21.5938L9.81254 24.7187C9.58338 24.8646 9.34379 24.9271 9.09379 24.9062C8.84379 24.8854 8.62504 24.8021 8.43754 24.6562C8.25004 24.5104 8.10421 24.3283 8.00004 24.11C7.89588 23.8917 7.87504 23.6467 7.93754 23.375L9.31254 17.4688L4.7188 13.5C4.51046 13.3125 4.38046 13.0988 4.32879 12.8587C4.27713 12.6187 4.29254 12.3846 4.37504 12.1563C4.45754 11.9279 4.58254 11.7404 4.75004 11.5938C4.91754 11.4471 5.14671 11.3533 5.43754 11.3125L11.5 10.7812L13.8438 5.21875C13.948 4.96875 14.1096 4.78125 14.3288 4.65625C14.548 4.53125 14.7717 4.46875 15 4.46875C15.2284 4.46875 15.4521 4.53125 15.6713 4.65625C15.8905 4.78125 16.0521 4.96875 16.1563 5.21875L18.5 10.7812L24.5625 11.3125C24.8542 11.3542 25.0834 11.4479 25.25 11.5938C25.4167 11.7396 25.5417 11.9271 25.625 12.1563C25.7084 12.3854 25.7242 12.62 25.6725 12.86C25.6209 13.1 25.4905 13.3133 25.2813 13.5L20.6875 17.4688L22.0625 23.375C22.125 23.6458 22.1042 23.8908 22 24.11C21.8959 24.3292 21.75 24.5112 21.5625 24.6562C21.375 24.8013 21.1563 24.8846 20.9063 24.9062C20.6563 24.9279 20.4167 24.8654 20.1875 24.7187L15 21.5938Z"
+                        fill="#FEE271"
+                      />
+                    </svg>
+                  </div>
+                  <p>106 reviews</p>
+                </div>
+              </div>
+              <div
+                class="import-sec w-full sm:w-[50%] lg:w-[25%] sm:ml-0 2xl:ml-10"
+              >
+                <h3 class="text-[24px] leaing-12.5 text-white font-bold">
+                  Important Links
+                </h3>
+                <p
+                  class="leading-12.5 text-white text-[20px] font-inter font-normal"
+                >
+                  Home
+                </p>
+                <p
+                  class="leading-12.5 text-white text-[20px] font-inter font-normal"
+                >
+                  About Us
+                </p>
+                <p class="leading-12.5 text-white text-[20px] font-inter">
+                  Treatments
+                </p>
+                <p class="leading-12.5 text-white text-[20px] font-inter">
+                  Dental Implants
+                </p>
+                <p class="leading-12.5 text-white text-[20px] font-normal">
+                  Contact Us
+                </p>
+              </div>
+              <div class="contact-us-sec w-full sm:w-[50%] lg:w-[25%] mt-30">
+                <h3
+                  class="text-[24px] leaing-12.5 text-white font-bold font-inter"
+                >
+                  Contact Us
+                </h3>
+                <p
+                  class="text-white leading-12.5 text-[20px] font-inter font-normal"
+                >
+                  143 Mt Dandenong Rd,
+                </p>
+                <p
+                  class="text-white leading-12.5 text-[20px] font-normal font-inter"
+                >
+                  Croydon VIC 3136
+                </p>
+                <p
+                  class="text-white font-inter leading-12.5 text-[20px] font-normal"
+                >
+                  Phone: (03) 9723 1100
+                </p>
+                <p
+                  class="text-white leading-12.5 text-[20px] font-normal font-inter"
+                >
+                  Email:
+                </p>
+                <p
+                  class="text-white leading-12.5 text-[20px] font-normal font-inter"
+                >
+                  croydon@finetooth.com.au
+                </p>
+                <p
+                  class="text-white text-[24px] leaing-12.5 my-11 mb-4 font-inter"
+                >
+                  Follow us
+                </p>
+                <ul class="flex justify-start items-center">
+                  <li class="">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20 3.75C23.45 3.75 26.25 6.55 26.25 10V20C26.25 23.45 23.45 26.25 20 26.25H10C6.55 26.25 3.75 23.45 3.75 20V10C3.75 6.55 6.55 3.75 10 3.75H15H20Z"
+                        stroke="white"
+                        stroke-opacity="0.7"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M15 10C17.7625 10 20 12.2375 20 15C20 17.7625 17.7625 20 15 20C12.2375 20 10 17.7625 10 15C10 12.2375 12.2375 10 15 10Z"
+                        stroke="white"
+                        stroke-opacity="0.7"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M21.25 10.625C22.2855 10.625 23.125 9.78553 23.125 8.75C23.125 7.71447 22.2855 6.875 21.25 6.875C20.2145 6.875 19.375 7.71447 19.375 8.75C19.375 9.78553 20.2145 10.625 21.25 10.625Z"
+                        fill="white"
+                        fill-opacity="0.7"
+                      />
+                    </svg>
+                  </li>
+                  <li>
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M17.5 16.875H20.625L21.875 11.875H17.5V9.375C17.5 8.0875 17.5 6.875 20 6.875H21.875V2.675C21.4675 2.62125 19.9287 2.5 18.3037 2.5C14.91 2.5 12.5 4.57125 12.5 8.375V11.875H8.75V16.875H12.5V27.5H17.5V16.875Z"
+                        fill="white"
+                        fill-opacity="0.7"
+                      />
+                    </svg>
+                  </li>
+                  <li class="mr-3">
+                    <svg
+                      width="30"
+                      height="30"
+                      viewBox="0 0 30 30"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.5 18.75L18.9875 15L12.5 11.25V18.75ZM26.95 8.9625C27.1125 9.55 27.225 10.3375 27.3 11.3375C27.3875 12.3375 27.425 13.2 27.425 13.95L27.5 15C27.5 17.7375 27.3 19.75 26.95 21.0375C26.6375 22.1625 25.9125 22.8875 24.7875 23.2C24.2 23.3625 23.125 23.475 21.475 23.55C19.85 23.6375 18.3625 23.675 16.9875 23.675L15 23.75C9.7625 23.75 6.5 23.55 5.2125 23.2C4.0875 22.8875 3.3625 22.1625 3.05 21.0375C2.8875 20.45 2.775 19.6625 2.7 18.6625C2.6125 17.6625 2.575 16.8 2.575 16.05L2.5 15C2.5 12.2625 2.7 10.25 3.05 8.9625C3.3625 7.8375 4.0875 7.1125 5.2125 6.8C5.8 6.6375 6.875 6.525 8.525 6.45C10.15 6.3625 11.6375 6.325 13.0125 6.325L15 6.25C20.2375 6.25 23.5 6.45 24.7875 6.8C25.9125 7.1125 26.6375 7.8375 26.95 8.9625Z"
+                        fill="white"
+                        fill-opacity="0.7"
+                      />
+                    </svg>
+                  </li>
+                </ul>
+              </div>
+              <div class="open-hours-sec w-full sm:w-[50%] lg:w-[25%] mt-16">
+                <h3
+                  class="text-[24px] leaing-12.5 font-inter text-white ml-7 font-bold"
+                >
+                  Opening Hours
+                </h3>
+                <div class="week-sec px-7 py-4 shadow-xl z-99 max-w-79.25">
+                  <div
+                    class="mon flex justify-between items-center max-w-79.25 mb-5"
+                  >
+                    <div class="text-white font-normal font-inter">Monday</div>
+                    <div class="text-white font-normal font-inter">
+                      8:00 AM-5:30 PM
+                    </div>
+                  </div>
+                  <div
+                    class="tue flex justify-between items-center max-w-79.25 mb-5"
+                  >
+                    <div class="text-white font-normal font-inter">Tuesday</div>
+                    <div class="text-white font-normal font-inter">
+                      8:30 AM-5:30 PM
+                    </div>
+                  </div>
+                  <div
+                    class="wed flex justify-between items-center max-w-79.25 mb-5"
+                  >
+                    <div class="text-white font-inter">Wednesday</div>
+                    <div class="text-white font-inter">8:30 AM-5:30 PM</div>
+                  </div>
+                  <div
+                    class="thur flex justify-between items-center max-w-79.25 mb-5"
+                  >
+                    <div class="text-white font-normal font-inter">
+                      Thursday
+                    </div>
+                    <div class="text-white font-normal font-inter">
+                      8:00 AM-5:30 PM
+                    </div>
+                  </div>
+                  <div
+                    class="fri flex justify-between items-center max-w-79.25 mb-5"
+                  >
+                    <div class="text-white font-normal font-inter">Friday</div>
+                    <div class="text-white font-normal font-inter">
+                      8:00 AM-5:30 PM
+                    </div>
+                  </div>
+                  <div
+                    class="satur flex justify-between items-center max-w-79.25 mb-5"
+                  >
+                    <div class="text-white font-normal font-inter">
+                      Saturday
+                    </div>
+                    <div class="text-white font-normal font-inter">
+                      9:00 AM-2:00 PM
+                    </div>
+                  </div>
+                  <div class="flex justify-between items-center max-w-79.25">
+                    <div class="text-white font-normal font-inter">Sunday</div>
+                    <div class="text-white font-normal font-inter">Closed</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="text-center text-white mt-22.5 pb-14 font-inter">
+            <a href="">©</a>2025 The Fine Tooth Company, All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
